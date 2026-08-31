@@ -42,9 +42,11 @@
                 @apply badge-base after:content-['Bandiera'] after:bg-[#297314];
             }
             .inf {
-                @apply badge-base after:content-['Infortunato'] after:bg-[#641414] ml-2;
+                @apply badge-base after:content-['Infortunato'] after:bg-[#641414];
             }
-
+            .inf::after {
+                margin-left: 0;
+            }
             .list-group {
                 @apply flex flex-col rounded-lg overflow-hidden border border-gray-700 bg-gray-800 shadow-md;
             }
@@ -151,22 +153,23 @@
                 { nome: "Di Maggio", status: "under", numero: 8, contratto: "proprietà", scadenza: 2030 },
             ],
             attaccanti: [
-                { nome: "Cheddira", status: "over", numero: "", contratto: "proprietà", scadenza: 2030 },
-                { nome: "Della Rocca", status: "under", numero: "", contratto: "proprietà", scadenza: 2029 },
-                { nome: "Di Paolo", status: "under", numero: "", contratto: "prestito", scadenza: 2027 },
+                { nome: "Cheddira", status: "over", numero: 9, contratto: "proprietà", scadenza: 2030 },
+                { nome: "Di Paolo", status: "under", numero: 77, contratto: "prestito", scadenza: 2027 },
                 { nome: "Russo", status: "bandiera", numero: 10, contratto: "proprietà", scadenza: 2030 },
-                { nome: "Insigne", status: "over", numero: 94, contratto: "proprietà", scadenza: 2027 },
                 { nome: "Biasci", status: "over", numero: 14, contratto: "proprietà", scadenza: 2027 },
                 { nome: "Favilli", status: "over", numero: 99, contratto: "proprietà", scadenza: 2027 },
                 { nome: "Pandolfi", status: "over", numero: 7, contratto: "proprietà", scadenza: 2029 },
-                { nome: "Fila", status: "over", numero: 11, contratto: "prestito", scadenza: 2027 },
+                { nome: "Fila", status: "over", numero: 11, contratto: "prestito", scadenza: 2027, infortunato: true },
             ],
-            inUscita: [],
+            inUscita: [
+                { nome: "Della Rocca", status: "under", destinazione: "" },    
+                { nome: "Insigne", status: "over", destinazione: "Cesena" },
+            ],
             fuoriLista: [],
             inPrestito: [
                 { nome: "Marchisano", status: "under", destinazione: "Giugliano" },
                 { nome: "De Cristofaro", status: "over", destinazione: "Latina" },
-                { nome: "D'Ausilio", status: "over", destinazione: "Iraklis Salonicco" },
+                { nome: "D'Ausilio", status: "over", destinazione: "Pescara" },
                 { nome: "Tribuzzi", status: "over", destinazione: "Bari" },
                 { nome: "Scotti", status: "under", destinazione: "Savoia" },
                 { nome: "Spadoni", status: "under", destinazione: "Crotone" },
