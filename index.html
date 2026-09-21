@@ -112,7 +112,7 @@
                 <!-- DIVISORE VISIVO -->
                 <div class="relative flex py-2 items-center">
                     <div class="flex-grow border-t border-gray-700"></div>
-                    <span class="flex-shrink-0 mx-4 text-gray-400 text-[11px] uppercase tracking-wider font-semibold">Mercato / Esuberi</span>
+                    <span class="flex-shrink-0 mx-4 text-gray-400 text-[11px] uppercase tracking-wider font-semibold">Mercato</span>
                     <div class="flex-grow border-t border-gray-700"></div>
                 </div>
 
@@ -133,13 +133,13 @@
                 { nome: "Sassi", status: "under", numero: 22, contratto: "proprietà", scadenza: 2027 }
             ],
             difensori: [
-                { nome: "Simic", status: "over", numero: 44, contratto: "proprietà", scadenza: 2027 },
+                { nome: "Simic", status: "over", numero: 44, contratto: "proprietà", scadenza: 2027, infortunato: true },
                 { nome: "Izzo", status: "over", numero: 4, contratto: "proprietà", scadenza: 2028 },
                 { nome: "Enrici", status: "over", numero: 56, contratto: "proprietà", scadenza: 2029 },
                 { nome: "Venturi", status: "over", numero: 23, contratto: "prestito", scadenza: 2027 },
-                { nome: "Di Bitonto", status: "under", numero: "", contratto: "prestito", scadenza: 2027 },
+                { nome: "Di Bitonto", status: "under", numero: 5, contratto: "prestito", scadenza: 2027 },
                 { nome: "Sala", status: "over", numero: 3, contratto: "proprietà", scadenza: 2028 },
-                { nome: "Cancellotti", status: "over", numero: 29, contratto: "proprietà", scadenza: 2028 },
+                { nome: "Cancellotti", status: "over", numero: 29, contratto: "proprietà", scadenza: 2028, infortunato: true },
                 { nome: "Moruzzi", status: "under", numero: 27, contratto: "prestito", scadenza: 2027 },
                 { nome: "Missori", status: "under", numero: 2, contratto: "prestito", scadenza: 2027 },
             ],
@@ -153,7 +153,7 @@
                 { nome: "Di Maggio", status: "under", numero: 8, contratto: "proprietà", scadenza: 2030 },
             ],
             attaccanti: [
-                { nome: "Adamo", status: "over", numero: "", contratto: "prestito", scadenza: 2027 },
+                { nome: "Adamo", status: "over", numero: 30, contratto: "prestito", scadenza: 2027 },
                 { nome: "Di Paolo", status: "under", numero: 77, contratto: "prestito", scadenza: 2027 },
                 { nome: "Russo", status: "bandiera", numero: 10, contratto: "proprietà", scadenza: 2030 },
                 { nome: "Biasci", status: "over", numero: 14, contratto: "proprietà", scadenza: 2027 },
@@ -283,7 +283,7 @@
             creaListaGiocatori("centrocampisti", "CENTROCAMPISTI", "", rosaAvellino.centrocampisti);
             creaListaGiocatori("attaccanti", "ATTACCANTI", "", rosaAvellino.attaccanti);
 
-            // Liste Mercato / Esuberi (NASCONDE il cerchietto del numero passando `false`)
+            // Liste Mercato (NASCONDE il cerchietto del numero passando `false`)
             creaListaGiocatori("in-prestito-list", "CEDUTI IN PRESTITO", "blu", rosaAvellino.inPrestito, false);
 
             if (rosaAvellino.inUscita.length > 0) {
