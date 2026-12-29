@@ -29,43 +29,18 @@
 
     <style type="text/tailwindcss">
         @layer components {
-            .badge-base {
-                @apply after:inline-block after:text-[11px] after:rounded-md after:px-1.5 after:py-[1px] after:ml-2.5 after:-translate-y-px;
-            }
-            .over {
-                @apply badge-base after:content-['Over'] after:bg-[#2952b3];
-            }
-            .under {
-                @apply badge-base after:content-['Under'] after:bg-[#297314];
-            }
-            .bandiera {
-                @apply badge-base after:content-['Bandiera'] after:bg-[#297314];
-            }
-            .inf {
-                @apply badge-base after:content-['Infortunato'] after:bg-[#641414];
-            }
-            .inf::after {
-                margin-left: 0;
-            }
-            .list-group {
-                @apply flex flex-col rounded-lg overflow-hidden border border-gray-700 bg-gray-800 shadow-md;
-            }
-            .list-group-item {
-                @apply flex justify-between items-center px-4 py-2.5 border-b border-gray-700 text-gray-200 text-sm;
-            }
-            .list-group-item:last-child {
-                @apply border-b-0;
-            }
-            
-            .list-title {
-                @apply font-bold bg-[#043900] text-white border-b-0 uppercase tracking-wider;
-            }
-            .list-title.red {
-                @apply bg-[#641414];
-            }
-            .list-title.blu {
-                @apply bg-[#2952b3];
-            }
+            .badge-base { @apply after:inline-block after:text-[11px] after:rounded-md after:px-1.5 after:py-[1px] after:ml-2.5 after:-translate-y-px; }
+            .over { @apply badge-base after:content-['Over'] after:bg-[#2952b3]; }
+            .under { @apply badge-base after:content-['Under'] after:bg-[#297314]; }
+            .bandiera { @apply badge-base after:content-['Bandiera'] after:bg-[#297314]; }
+            .inf { @apply badge-base after:content-['Infortunato'] after:bg-[#641414]; }
+            .inf::after { margin-left: 0; }
+            .list-group { @apply flex flex-col rounded-lg overflow-hidden border border-gray-700 bg-gray-800 shadow-md; }
+            .list-group-item { @apply flex justify-between items-center px-4 py-2.5 border-b border-gray-700 text-gray-200 text-sm; }
+            .list-group-item:last-child { @apply border-b-0; }
+            .list-title { @apply font-bold bg-[#043900] text-white border-b-0 uppercase tracking-wider; }
+            .list-title.red { @apply bg-[#641414]; }
+            .list-title.blu { @apply bg-[#2952b3]; }
         }
     </style>
 </head>
